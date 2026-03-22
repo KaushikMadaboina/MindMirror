@@ -1,0 +1,223 @@
+{
+  "journals": [
+    {
+      "id": 1,
+      "user_id": "c41fe0fc-cb3f-439f-be64-08865943f888",
+      "text": "I feel overwhelmed but trying to stay calm and hopeful",
+      "detected_emotion": "stressed",
+      "tags": [
+        "work",
+        "stress"
+      ],
+      "created_at": "2026-03-22T19:15:02.249397",
+      "updated_at": "2026-03-22T19:15:02.249397"
+    },
+    {
+      "id": 2,
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "text": "sad",
+      "detected_emotion": "sad",
+      "tags": [
+        "mindful",
+        "reflection"
+      ],
+      "created_at": "2026-03-22T19:27:07.897339",
+      "updated_at": "2026-03-22T19:27:07.897339"
+    },
+    {
+      "id": 3,
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "text": "sad",
+      "detected_emotion": "sad",
+      "tags": [
+        "mindful",
+        "reflection"
+      ],
+      "created_at": "2026-03-22T19:27:08.930384",
+      "updated_at": "2026-03-22T19:27:08.930384"
+    },
+    {
+      "id": 4,
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "text": "sad",
+      "detected_emotion": "sad",
+      "tags": [
+        "mindful",
+        "reflection"
+      ],
+      "created_at": "2026-03-22T19:27:11.913157",
+      "updated_at": "2026-03-22T19:27:11.913157"
+    },
+    {
+      "id": 5,
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "text": "anxious",
+      "detected_emotion": "stressed",
+      "tags": [
+        "mindful",
+        "reflection"
+      ],
+      "created_at": "2026-03-22T19:36:17.990657",
+      "updated_at": "2026-03-22T19:36:17.990657"
+    },
+    {
+      "id": 6,
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "text": "anxious",
+      "detected_emotion": "stressed",
+      "tags": [
+        "mindful",
+        "reflection"
+      ],
+      "created_at": "2026-03-22T19:36:18.290976",
+      "updated_at": "2026-03-22T19:36:18.290976"
+    },
+    {
+      "id": 7,
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "text": "anxious",
+      "detected_emotion": "stressed",
+      "tags": [
+        "mindful",
+        "reflection"
+      ],
+      "created_at": "2026-03-22T19:36:21.288615",
+      "updated_at": "2026-03-22T19:36:21.288615"
+    },
+    {
+      "id": 8,
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "text": "anxious",
+      "detected_emotion": "stressed",
+      "tags": [
+        "mindful",
+        "reflection"
+      ],
+      "created_at": "2026-03-22T19:36:24.561944",
+      "updated_at": "2026-03-22T19:36:24.561944"
+    }
+  ],
+  "mood_logs": [
+    {
+      "user_id": "c41fe0fc-cb3f-439f-be64-08865943f888",
+      "mood_score": 2,
+      "detected_emotion": "stressed",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:15:02.249913"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "mood_score": 2,
+      "detected_emotion": "sad",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:27:07.897339"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "mood_score": 2,
+      "detected_emotion": "sad",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:27:08.935380"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "mood_score": 2,
+      "detected_emotion": "sad",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:27:11.915162"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "mood_score": 2,
+      "detected_emotion": "stressed",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:36:17.991162"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "mood_score": 2,
+      "detected_emotion": "stressed",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:36:18.290976"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "mood_score": 2,
+      "detected_emotion": "stressed",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:36:21.288615"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "mood_score": 2,
+      "detected_emotion": "stressed",
+      "source": "journal",
+      "logged_at": "2026-03-22T19:36:24.564110"
+    }
+  ],
+  "ai_responses": [
+    {
+      "user_id": "c41fe0fc-cb3f-439f-be64-08865943f888",
+      "prompt_text": "I feel overwhelmed but trying to stay calm",
+      "detected_emotion": "stressed",
+      "response_text": "It sounds like you are feeling overwhelmed, and that pressure is very real. From what you shared, there are multiple demands competing for your attention. You deserve a calmer pace in this moment. Try choosing one task that takes under ten minutes and focus only on that first.",
+      "created_at": "2026-03-22T19:15:08.374711"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "prompt_text": "sad",
+      "detected_emotion": "sad",
+      "response_text": "I can hear how heavy this feels for you right now, and your sadness makes sense. When emotions pile up, even small tasks can feel harder than usual. You are not failing, you are carrying a lot. A gentle next step is to pause for one minute and write one kind sentence to yourself.",
+      "created_at": "2026-03-22T19:18:58.193422"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "prompt_text": "very sad\n\nPlease respond in 8-10 supportive sentences with emotional validation, practical grounding steps, and a hopeful close.",
+      "detected_emotion": "sad",
+      "response_text": "I can hear how heavy this feels for you right now, and your sadness makes sense. When emotions pile up, even small tasks can feel harder than usual. You are not failing, you are carrying a lot. A gentle next step is to pause for one minute and write one kind sentence to yourself.",
+      "created_at": "2026-03-22T19:59:46.493613"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "prompt_text": "sad\n\nPlease respond in 8-10 supportive sentences with emotional validation, practical grounding steps, and a hopeful close.",
+      "detected_emotion": "sad",
+      "response_text": "I can hear how heavy this feels for you right now, and your sadness makes sense. When emotions pile up, even small tasks can feel harder than usual. You are not failing, you are carrying a lot. A gentle next step is to pause for one minute and write one kind sentence to yourself.",
+      "created_at": "2026-03-22T20:10:31.011763"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "prompt_text": "i feel insecure\n\nPlease respond in 8-10 supportive sentences with emotional validation, practical grounding steps, and a hopeful close.",
+      "detected_emotion": "neutral",
+      "response_text": "Thank you for checking in, even if your emotions feel unclear right now. Neutral moments are still valuable signals about your overall wellbeing. You are building awareness by pausing and noticing. A helpful next step is to list three simple observations about your current moment.",
+      "created_at": "2026-03-22T20:18:19.310996"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "prompt_text": "happy\n\nPlease respond in 8-10 supportive sentences with emotional validation, practical grounding steps, and a hopeful close.",
+      "detected_emotion": "neutral",
+      "response_text": "Thank you for checking in, even if your emotions feel unclear right now. Neutral moments are still valuable signals about your overall wellbeing. You are building awareness by pausing and noticing. A helpful next step is to list three simple observations about your current moment.",
+      "created_at": "2026-03-22T20:24:35.166569"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "prompt_text": "i am happy\n\nPlease respond in 8-10 supportive sentences with emotional validation, practical grounding steps, and a hopeful close.",
+      "detected_emotion": "neutral",
+      "response_text": "Thank you for checking in, even if your emotions feel unclear right now. Neutral moments are still valuable signals about your overall wellbeing. You are building awareness by pausing and noticing. A helpful next step is to list three simple observations about your current moment.",
+      "created_at": "2026-03-22T20:24:54.032200"
+    },
+    {
+      "user_id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+      "prompt_text": "sad\n\nPlease respond in 8-10 supportive sentences with emotional validation, practical grounding steps, and a hopeful close.",
+      "detected_emotion": "sad",
+      "response_text": "I can hear how heavy this feels for you right now, and your sadness makes sense. When emotions pile up, even small tasks can feel harder than usual. You are not failing, you are carrying a lot. A gentle next step is to pause for one minute and write one kind sentence to yourself.",
+      "created_at": "2026-03-22T20:28:33.819178"
+    },
+    {
+      "user_id": "c31dadba-9d6b-423e-a5c2-e89ac845f36d",
+      "prompt_text": "i feel anxious\n\nPlease respond in 8-10 supportive sentences with emotional validation, practical grounding steps, and a hopeful close.",
+      "detected_emotion": "stressed",
+      "response_text": "It sounds like you are feeling overwhelmed, and that pressure is very real. From what you shared, there are multiple demands competing for your attention. You deserve a calmer pace in this moment. Try choosing one task that takes under ten minutes and focus only on that first.",
+      "created_at": "2026-03-22T20:59:02.521190"
+    }
+  ]
+}

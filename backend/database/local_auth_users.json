@@ -1,0 +1,18 @@
+{
+  "demo.user+local@mindmirror.app": {
+    "id": "64dc3fce-2ec2-4a6e-b72e-6c74d1389f38",
+    "password_hash": "scrypt:32768:8:1$ppJtY3bjxe8ZkJBr$351effc21cf00bb1fa477c842eb8093609a06155994fb4d493e5d8bdda72e782eb9105eec6fecc8fdcf18485b2ff710cbed9b09d7b5313ff04fc06946d55d7f5"
+  },
+  "kaushikrokz999@gmail.com": {
+    "id": "9fd9a1d0-0759-4a80-897c-da26bd2c2c6b",
+    "password_hash": "scrypt:32768:8:1$SJrjPJMZJxHPcwti$96518412303d4473f04e58acea27e579b3384f89b907699ebd607d53c57f07c58169ef6a6e632fbf59696c3fffb0ee13c77e6cbebaa6a7d9aa1f189b8283af17"
+  },
+  "demo.feature@mindmirror.app": {
+    "id": "c41fe0fc-cb3f-439f-be64-08865943f888",
+    "password_hash": "scrypt:32768:8:1$gXgFJWDlODRThEoA$08226721867c0f7c77e512cbd0a02931a308ead0fa264bb291d0c4fa986da415ade74b7914390904f57624a033b7288dfbc0807c25824c89ef8b6c9913940c3b"
+  },
+  "satvikatipparthi@gmail.com": {
+    "id": "c31dadba-9d6b-423e-a5c2-e89ac845f36d",
+    "password_hash": "scrypt:32768:8:1$qXISM1CXMnfTowzF$ac359a7a2f2592aad3938417bb69a884a564a40248ace327999335c44fbe887a5b807da60df053013d532cc16b27c925c2fd2df21efcc2c382ae1b73f34badd9"
+  }
+}
